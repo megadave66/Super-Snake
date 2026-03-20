@@ -1,0 +1,1590 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/uname"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/uname"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/uname"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: Emscripten - 1 - x86
+      The host system is: Darwin - 24.6.0 - arm64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/gmake"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/gmake"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/gmake"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/Library/Apple/usr/bin/gmake"
+    found: "/opt/homebrew/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-strip"
+      - "strip"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-strip"
+      - "/private/tmp/emsdk-work/emsdk/llvm-strip"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-strip"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-strip"
+      - "/usr/local/bin/llvm-strip"
+      - "/System/Cryptexes/App/usr/bin/llvm-strip"
+      - "/usr/bin/llvm-strip"
+      - "/bin/llvm-strip"
+      - "/usr/sbin/llvm-strip"
+      - "/sbin/llvm-strip"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-strip"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-strip"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-strip"
+      - "/Library/Apple/usr/bin/llvm-strip"
+      - "/opt/homebrew/bin/llvm-strip"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-strip"
+      - "/Users/davidotuathail/.cargo/bin/llvm-strip"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-strip"
+      - "/bin/llvm-strip"
+      - "/sbin/llvm-strip"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/strip"
+      - "/private/tmp/emsdk-work/emsdk/strip"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/strip"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/strip"
+      - "/usr/local/bin/strip"
+      - "/System/Cryptexes/App/usr/bin/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld.lld"
+      - "ld"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/ld.lld"
+      - "/private/tmp/emsdk-work/emsdk/ld.lld"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/ld.lld"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/ld.lld"
+      - "/usr/local/bin/ld.lld"
+      - "/System/Cryptexes/App/usr/bin/ld.lld"
+      - "/usr/bin/ld.lld"
+      - "/bin/ld.lld"
+      - "/usr/sbin/ld.lld"
+      - "/sbin/ld.lld"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/ld.lld"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/ld.lld"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/ld.lld"
+      - "/Library/Apple/usr/bin/ld.lld"
+      - "/opt/homebrew/bin/ld.lld"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/ld.lld"
+      - "/Users/davidotuathail/.cargo/bin/ld.lld"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/ld.lld"
+      - "/bin/ld.lld"
+      - "/sbin/ld.lld"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/ld"
+      - "/private/tmp/emsdk-work/emsdk/ld"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/ld"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/ld"
+      - "/usr/local/bin/ld"
+      - "/System/Cryptexes/App/usr/bin/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-objdump"
+      - "/private/tmp/emsdk-work/emsdk/llvm-objdump"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-objdump"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-objdump"
+      - "/usr/local/bin/llvm-objdump"
+      - "/System/Cryptexes/App/usr/bin/llvm-objdump"
+      - "/usr/bin/llvm-objdump"
+      - "/bin/llvm-objdump"
+      - "/usr/sbin/llvm-objdump"
+      - "/sbin/llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-objdump"
+      - "/Library/Apple/usr/bin/llvm-objdump"
+      - "/opt/homebrew/bin/llvm-objdump"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-objdump"
+      - "/Users/davidotuathail/.cargo/bin/llvm-objdump"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-objdump"
+      - "/bin/llvm-objdump"
+      - "/sbin/llvm-objdump"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/objdump"
+      - "/private/tmp/emsdk-work/emsdk/objdump"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/objdump"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/objdump"
+      - "/usr/local/bin/objdump"
+      - "/System/Cryptexes/App/usr/bin/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-objcopy"
+      - "/private/tmp/emsdk-work/emsdk/llvm-objcopy"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-objcopy"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-objcopy"
+      - "/usr/local/bin/llvm-objcopy"
+      - "/System/Cryptexes/App/usr/bin/llvm-objcopy"
+      - "/usr/bin/llvm-objcopy"
+      - "/bin/llvm-objcopy"
+      - "/usr/sbin/llvm-objcopy"
+      - "/sbin/llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-objcopy"
+      - "/Library/Apple/usr/bin/llvm-objcopy"
+      - "/opt/homebrew/bin/llvm-objcopy"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-objcopy"
+      - "/Users/davidotuathail/.cargo/bin/llvm-objcopy"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-objcopy"
+      - "/bin/llvm-objcopy"
+      - "/sbin/llvm-objcopy"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/objcopy"
+      - "/private/tmp/emsdk-work/emsdk/objcopy"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/objcopy"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/Library/Apple/usr/bin/objcopy"
+      - "/opt/homebrew/bin/objcopy"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/objcopy"
+      - "/Users/davidotuathail/.cargo/bin/objcopy"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/objcopy"
+      - "/bin/objcopy"
+      - "/sbin/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-readelf"
+      - "/private/tmp/emsdk-work/emsdk/llvm-readelf"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-readelf"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-readelf"
+      - "/usr/local/bin/llvm-readelf"
+      - "/System/Cryptexes/App/usr/bin/llvm-readelf"
+      - "/usr/bin/llvm-readelf"
+      - "/bin/llvm-readelf"
+      - "/usr/sbin/llvm-readelf"
+      - "/sbin/llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-readelf"
+      - "/Library/Apple/usr/bin/llvm-readelf"
+      - "/opt/homebrew/bin/llvm-readelf"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-readelf"
+      - "/Users/davidotuathail/.cargo/bin/llvm-readelf"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-readelf"
+      - "/bin/llvm-readelf"
+      - "/sbin/llvm-readelf"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/readelf"
+      - "/private/tmp/emsdk-work/emsdk/readelf"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/readelf"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/Library/Apple/usr/bin/readelf"
+      - "/opt/homebrew/bin/readelf"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/readelf"
+      - "/Users/davidotuathail/.cargo/bin/readelf"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/readelf"
+      - "/bin/readelf"
+      - "/sbin/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-dlltool"
+      - "/private/tmp/emsdk-work/emsdk/llvm-dlltool"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-dlltool"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-dlltool"
+      - "/usr/local/bin/llvm-dlltool"
+      - "/System/Cryptexes/App/usr/bin/llvm-dlltool"
+      - "/usr/bin/llvm-dlltool"
+      - "/bin/llvm-dlltool"
+      - "/usr/sbin/llvm-dlltool"
+      - "/sbin/llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-dlltool"
+      - "/Library/Apple/usr/bin/llvm-dlltool"
+      - "/opt/homebrew/bin/llvm-dlltool"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-dlltool"
+      - "/Users/davidotuathail/.cargo/bin/llvm-dlltool"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-dlltool"
+      - "/bin/llvm-dlltool"
+      - "/sbin/llvm-dlltool"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/dlltool"
+      - "/private/tmp/emsdk-work/emsdk/dlltool"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/dlltool"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/Library/Apple/usr/bin/dlltool"
+      - "/opt/homebrew/bin/dlltool"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/dlltool"
+      - "/Users/davidotuathail/.cargo/bin/dlltool"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/dlltool"
+      - "/bin/dlltool"
+      - "/sbin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/llvm-addr2line"
+      - "/private/tmp/emsdk-work/emsdk/llvm-addr2line"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/llvm-addr2line"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/llvm-addr2line"
+      - "/usr/local/bin/llvm-addr2line"
+      - "/System/Cryptexes/App/usr/bin/llvm-addr2line"
+      - "/usr/bin/llvm-addr2line"
+      - "/bin/llvm-addr2line"
+      - "/usr/sbin/llvm-addr2line"
+      - "/sbin/llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-addr2line"
+      - "/Library/Apple/usr/bin/llvm-addr2line"
+      - "/opt/homebrew/bin/llvm-addr2line"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-addr2line"
+      - "/Users/davidotuathail/.cargo/bin/llvm-addr2line"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/llvm-addr2line"
+      - "/bin/llvm-addr2line"
+      - "/sbin/llvm-addr2line"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/addr2line"
+      - "/private/tmp/emsdk-work/emsdk/addr2line"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/addr2line"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/Library/Apple/usr/bin/addr2line"
+      - "/opt/homebrew/bin/addr2line"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/addr2line"
+      - "/Users/davidotuathail/.cargo/bin/addr2line"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/addr2line"
+      - "/bin/addr2line"
+      - "/sbin/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/tapi"
+      - "/private/tmp/emsdk-work/emsdk/tapi"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/tapi"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/tapi"
+      - "/Users/davidotuathail/.cargo/bin/tapi"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/tapi"
+      - "/bin/tapi"
+      - "/sbin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Platform/Emscripten.cmake:6 (find_file)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "_EMSCRIPTEN_PLATFORM_MODULE"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "Platform/Emscripten.cmake"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/Platform.framework/Headers/Emscripten.cmake"
+    found: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:8 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-23.0"
+      - "clang-scan-deps-23"
+      - "clang-scan-deps23"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/clang-scan-deps-23.0"
+      - "/private/tmp/emsdk-work/emsdk/clang-scan-deps-23.0"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/clang-scan-deps-23.0"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/clang-scan-deps-23.0"
+      - "/usr/local/bin/clang-scan-deps-23.0"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps-23.0"
+      - "/usr/bin/clang-scan-deps-23.0"
+      - "/bin/clang-scan-deps-23.0"
+      - "/usr/sbin/clang-scan-deps-23.0"
+      - "/sbin/clang-scan-deps-23.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps-23.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps-23.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps-23.0"
+      - "/Library/Apple/usr/bin/clang-scan-deps-23.0"
+      - "/opt/homebrew/bin/clang-scan-deps-23.0"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps-23.0"
+      - "/Users/davidotuathail/.cargo/bin/clang-scan-deps-23.0"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/clang-scan-deps-23.0"
+      - "/bin/clang-scan-deps-23.0"
+      - "/sbin/clang-scan-deps-23.0"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/clang-scan-deps-23"
+      - "/private/tmp/emsdk-work/emsdk/clang-scan-deps-23"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/clang-scan-deps-23"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/clang-scan-deps-23"
+      - "/usr/local/bin/clang-scan-deps-23"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps-23"
+      - "/usr/bin/clang-scan-deps-23"
+      - "/bin/clang-scan-deps-23"
+      - "/usr/sbin/clang-scan-deps-23"
+      - "/sbin/clang-scan-deps-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps-23"
+      - "/Library/Apple/usr/bin/clang-scan-deps-23"
+      - "/opt/homebrew/bin/clang-scan-deps-23"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps-23"
+      - "/Users/davidotuathail/.cargo/bin/clang-scan-deps-23"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/clang-scan-deps-23"
+      - "/bin/clang-scan-deps-23"
+      - "/sbin/clang-scan-deps-23"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/clang-scan-deps23"
+      - "/private/tmp/emsdk-work/emsdk/clang-scan-deps23"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/clang-scan-deps23"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/clang-scan-deps23"
+      - "/usr/local/bin/clang-scan-deps23"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps23"
+      - "/usr/bin/clang-scan-deps23"
+      - "/bin/clang-scan-deps23"
+      - "/usr/sbin/clang-scan-deps23"
+      - "/sbin/clang-scan-deps23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps23"
+      - "/Library/Apple/usr/bin/clang-scan-deps23"
+      - "/opt/homebrew/bin/clang-scan-deps23"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps23"
+      - "/Users/davidotuathail/.cargo/bin/clang-scan-deps23"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/clang-scan-deps23"
+      - "/bin/clang-scan-deps23"
+      - "/sbin/clang-scan-deps23"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/clang-scan-deps"
+      - "/private/tmp/emsdk-work/emsdk/clang-scan-deps"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/clang-scan-deps"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/clang-scan-deps"
+      - "/usr/local/bin/clang-scan-deps"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps"
+      - "/usr/bin/clang-scan-deps"
+      - "/bin/clang-scan-deps"
+      - "/usr/sbin/clang-scan-deps"
+      - "/sbin/clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps"
+      - "/Library/Apple/usr/bin/clang-scan-deps"
+      - "/opt/homebrew/bin/clang-scan-deps"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps"
+      - "/Users/davidotuathail/.cargo/bin/clang-scan-deps"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/clang-scan-deps"
+      - "/bin/clang-scan-deps"
+      - "/sbin/clang-scan-deps"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:66 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/pkg-config"
+      - "/private/tmp/emsdk-work/emsdk/pkgconf"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/pkg-config"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/pkgconf"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/pkg-config"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/pkgconf"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/pkg-config"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/pkgconf"
+      - "/usr/local/bin/pkg-config"
+      - "/usr/local/bin/pkgconf"
+      - "/System/Cryptexes/App/usr/bin/pkg-config"
+      - "/System/Cryptexes/App/usr/bin/pkgconf"
+      - "/usr/bin/pkg-config"
+      - "/usr/bin/pkgconf"
+      - "/bin/pkg-config"
+      - "/bin/pkgconf"
+      - "/usr/sbin/pkg-config"
+      - "/usr/sbin/pkgconf"
+      - "/sbin/pkg-config"
+      - "/sbin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/pkgconf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/pkg-config"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/pkgconf"
+      - "/Library/Apple/usr/bin/pkg-config"
+      - "/Library/Apple/usr/bin/pkgconf"
+    found: "/opt/homebrew/bin/pkg-config"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake/sdlcpu.cmake:95 (try_compile)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:83 (SDL_DetectTargetCPUArchitectures)"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "SDL_CPU_CHECK_ALL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_ad009/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_ad009.dir/build.make CMakeFiles/cmTC_ad009.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp'
+        Building C object CMakeFiles/cmTC_ad009.dir/SDL_detect_arch.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc    -MD -MT CMakeFiles/cmTC_ad009.dir/SDL_detect_arch.c.o -MF CMakeFiles/cmTC_ad009.dir/SDL_detect_arch.c.o.d -o CMakeFiles/cmTC_ad009.dir/SDL_detect_arch.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch.c
+        shared:INFO: (Emscripten: Running sanity checks)
+        Linking C static library libcmTC_ad009.a
+        /opt/homebrew/bin/cmake -P CMakeFiles/cmTC_ad009.dir/cmake_clean_target.cmake
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ad009.dir/link.txt --verbose=1
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emar qc libcmTC_ad009.a CMakeFiles/cmTC_ad009.dir/SDL_detect_arch.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emranlib libcmTC_ad009.a
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake/sdlcompilers.cmake:34 (check_c_compiler_flag)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake/sdlcompilers.cmake:173 (cached_check_c_compiler_flag)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:493 (SDL_AddCommonCompilerFlags)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_FCOLOR_DIAGNOSTICS"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_FCOLOR_DIAGNOSTICS"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_936e5/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_936e5.dir/build.make CMakeFiles/cmTC_936e5.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH'
+        Building C object CMakeFiles/cmTC_936e5.dir/src.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc -DCOMPILER_SUPPORTS_FCOLOR_DIAGNOSTICS  -D_GNU_SOURCE=1   -fcolor-diagnostics -MD -MT CMakeFiles/cmTC_936e5.dir/src.c.o -MF CMakeFiles/cmTC_936e5.dir/src.c.o.d -o CMakeFiles/cmTC_936e5.dir/src.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH/src.c
+        Linking C executable cmTC_936e5.js
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_936e5.dir/link.txt --verbose=1
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 @CMakeFiles/cmTC_936e5.dir/objects1.rsp -o cmTC_936e5.js
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-aSANOH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:1174 (check_symbol_exists)"
+    checks:
+      - "Looking for getresgid"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "HAVE_GETRESGID"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_5b8c7/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_5b8c7.dir/build.make CMakeFiles/cmTC_5b8c7.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S'
+        Building C object CMakeFiles/cmTC_5b8c7.dir/CheckSymbolExists.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 -MD -MT CMakeFiles/cmTC_5b8c7.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_5b8c7.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_5b8c7.dir/CheckSymbolExists.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S/CheckSymbolExists.c
+        Linking C executable cmTC_5b8c7.js
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5b8c7.dir/link.txt --verbose=1
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 @CMakeFiles/cmTC_5b8c7.dir/objects1.rsp -o cmTC_5b8c7.js
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-Nxqv4S'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:1175 (check_symbol_exists)"
+    checks:
+      - "Looking for getresuid"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "HAVE_GETRESUID"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_a838c/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_a838c.dir/build.make CMakeFiles/cmTC_a838c.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd'
+        Building C object CMakeFiles/cmTC_a838c.dir/CheckSymbolExists.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 -MD -MT CMakeFiles/cmTC_a838c.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_a838c.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_a838c.dir/CheckSymbolExists.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd/CheckSymbolExists.c
+        Linking C executable cmTC_a838c.js
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a838c.dir/link.txt --verbose=1
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 @CMakeFiles/cmTC_a838c.dir/objects1.rsp -o cmTC_a838c.js
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-x9rvKd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:3466 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_POSIX_SPAWN"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "HAVE_POSIX_SPAWN"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_aa6e0/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_aa6e0.dir/build.make CMakeFiles/cmTC_aa6e0.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA'
+        Building C object CMakeFiles/cmTC_aa6e0.dir/src.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc -DHAVE_POSIX_SPAWN  -D_GNU_SOURCE=1 -MD -MT CMakeFiles/cmTC_aa6e0.dir/src.c.o -MF CMakeFiles/cmTC_aa6e0.dir/src.c.o.d -o CMakeFiles/cmTC_aa6e0.dir/src.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA/src.c
+        Linking C executable cmTC_aa6e0.js
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aa6e0.dir/link.txt --verbose=1
+        wasm-ld: error: CMakeFiles/cmTC_aa6e0.dir/src.c.o: undefined symbol: posix_spawnp
+        emcc: error: '/private/tmp/emsdk-work/emsdk/upstream/bin/wasm-ld -o cmTC_aa6e0.wasm /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpmxv23zy4libemscripten_js_symbols.so --strip-debug --export=emscripten_stack_get_end --export=emscripten_stack_get_free --export=emscripten_stack_get_base --export=emscripten_stack_get_current --export=emscripten_stack_init --export=_emscripten_stack_alloc --export=__wasm_call_ctors --export=_emscripten_stack_restore --export-if-defined=__start_em_asm --export-if-defined=__stop_em_asm --export-if-defined=__start_em_lib_deps --export-if-defined=__stop_em_lib_deps --export-if-defined=__start_em_js --export-if-defined=__stop_em_js --export-if-defined=main --export-if-defined=__main_argc_argv --export-if-defined=fflush --export-table -z stack-size=65536 --no-growable-memory --initial-heap=16777216 --no-entry --stack-first --table-base=1 CMakeFiles/cmTC_aa6e0.dir/src.c.o -L/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten -L/private/tmp/emsdk-work/emsdk/upstream/emscripten/src/lib -lGL-getprocaddr -lal -lhtml5 -lstubs-debug -lnoexit -lc-debug -ldlmalloc-debug -lcompiler_rt -lc++-debug-noexcept -lc++abi-debug-noexcept -lsockets -mllvm -combiner-global-alias-analysis=false -mllvm -enable-emscripten-sjlj -mllvm -disable-lsr' failed (returned 1)
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 @CMakeFiles/cmTC_aa6e0.dir/objects1.rsp -o cmTC_aa6e0.js
+        gmake[1]: *** [CMakeFiles/cmTC_aa6e0.dir/build.make:104: cmTC_aa6e0.js] Error 1
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-6VVeWA'
+        gmake: *** [Makefile:134: cmTC_aa6e0/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:3503 (check_symbol_exists)"
+    checks:
+      - "Looking for vfork"
+    directories:
+      source: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8"
+      binary: "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules;/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake"
+    buildResult:
+      variable: "LIBC_HAS_VFORK"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_25092/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_25092.dir/build.make CMakeFiles/cmTC_25092.dir/build
+        gmake[1]: Entering directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8'
+        Building C object CMakeFiles/cmTC_25092.dir/CheckSymbolExists.c.o
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 -MD -MT CMakeFiles/cmTC_25092.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_25092.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_25092.dir/CheckSymbolExists.c.o -c /Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8/CheckSymbolExists.c
+        Linking C executable cmTC_25092.js
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_25092.dir/link.txt --verbose=1
+        /private/tmp/emsdk-work/emsdk/upstream/emscripten/emcc   -D_GNU_SOURCE=1 @CMakeFiles/cmTC_25092.dir/objects1.rsp -o cmTC_25092.js
+        gmake[1]: Leaving directory '/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/CMakeScratch/TryCompile-W0MpR8'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/FindGit.cmake:111 (find_program)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/cmake/GetGitRevisionDescription.cmake:193 (find_package)"
+      - "/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/third_party/SDL/CMakeLists.txt:3714 (git_describe)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Users/davidotuathail/.cargo/bin/"
+      - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/git"
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/git"
+      - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF/git"
+      - "/Users/davidotuathail/Documents/Coding/gbdk/bin/git"
+      - "/usr/local/bin/git"
+      - "/System/Cryptexes/App/usr/bin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+        - "/"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot;/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Platform/Emscripten.cmake:6 (find_file)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "_EMSCRIPTEN_PLATFORM_MODULE"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "Platform/Emscripten.cmake"
+    candidate_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/"
+    searched_directories:
+      - "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/Platform.framework/Headers/Emscripten.cmake"
+    found: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake"
+    search_context:
+      ENV{PATH}:
+        - "/private/tmp/emsdk-work/emsdk"
+        - "/private/tmp/emsdk-work/emsdk/upstream/emscripten"
+        - "/Users/davidotuathail/.codex/tmp/arg0/codex-arg0pW1FDF"
+        - "/Users/davidotuathail/Documents/Coding/gbdk/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/opt/homebrew/bin"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Users/davidotuathail/.cargo/bin"
+        - "/Users/davidotuathail/.vscode/extensions/openai.chatgpt-26.311.21342-darwin-arm64/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/private/tmp/emsdk-work/emsdk/upstream/emscripten/cache/sysroot"
+...

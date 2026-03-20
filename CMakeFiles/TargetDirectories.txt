@@ -1,0 +1,7 @@
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/snake_web.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/edit_cache.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/CMakeFiles/rebuild_cache.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/SDL3-static.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/SDL3_test.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/edit_cache.dir
+/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/CMakeFiles/rebuild_cache.dir

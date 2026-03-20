@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/cmake_install.cmake",
+		"/Users/davidotuathail/Documents/Coding/SDL3/projects/Snake/build-web/sdl3-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
