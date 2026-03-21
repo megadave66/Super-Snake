@@ -71,7 +71,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpipjath82.js
+// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpnwc2a26b.js
 
   if (!Module['expectedDataFileDownloads']) Module['expectedDataFileDownloads'] = 0;
   Module['expectedDataFileDownloads']++;
@@ -204,21 +204,21 @@ Module['FS_createPath']("/", "sounds", true, true);
 
   })();
 
-// end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpipjath82.js
-// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmphr38clc9.js
+// end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpnwc2a26b.js
+// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmppk2tk_jd.js
 
     // All the pre-js content up to here must remain later on, we need to run
     // it.
     if ((typeof ENVIRONMENT_IS_WASM_WORKER != 'undefined' && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD != 'undefined' && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET != 'undefined' && ENVIRONMENT_IS_AUDIO_WORKLET)) Module['preRun'] = [];
     var necessaryPreJSTasks = Module['preRun'].slice();
-  // end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmphr38clc9.js
-// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpzw2b2t1i.js
+  // end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmppk2tk_jd.js
+// include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpsdosdkz3.js
 
     if (!Module['preRun']) throw 'Module.preRun should exist because file support used it; did a pre-js delete it?';
     necessaryPreJSTasks.forEach((task) => {
       if (Module['preRun'].indexOf(task) < 0) throw 'All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?';
     });
-  // end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpzw2b2t1i.js
+  // end include: /var/folders/84/f3_swsb56hb6bd6y35jyk3tc0000gp/T/tmpsdosdkz3.js
 
 
 var arguments_ = [];
@@ -8319,8 +8319,6 @@ var findStringEnd = (heapOrArray, idx, maxBytesToRead, ignoreNul) => {
     };
 
 
-  var requestFullscreen = Browser.requestFullscreen;
-
   var FS_createPath = (...args) => FS.createPath(...args);
 
 
@@ -8401,7 +8399,6 @@ if (Module['wasmBinary']) wasmBinary = Module['wasmBinary'];
 // Begin runtime exports
   Module['addRunDependency'] = addRunDependency;
   Module['removeRunDependency'] = removeRunDependency;
-  Module['requestFullscreen'] = requestFullscreen;
   Module['FS_preloadFile'] = FS_preloadFile;
   Module['FS_unlink'] = FS_unlink;
   Module['FS_createPath'] = FS_createPath;
@@ -8638,6 +8635,7 @@ missingLibrarySymbols.forEach(missingLibrarySymbol)
   'exceptionCaught',
   'ExceptionInfo',
   'Browser',
+  'requestFullscreen',
   'requestFullScreen',
   'setCanvasSize',
   'getUserMedia',
